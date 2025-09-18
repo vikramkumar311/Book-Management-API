@@ -1,0 +1,94 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "year": 2018
+    },
+    {
+      "id": 2,
+      "title": "The 7 Habits of Highly Effective People",
+      "author": "Stephen R. Covey",
+      "year": 1989
+    },
+    {
+      "id": 3,
+      "title": "Think and Grow Rich",
+      "author": "Napoleon Hill",
+      "year": 1937
+    },
+    {
+      "id": 4,
+      "title": "Clean Code: A Handbook of Agile Software Craftsmanship",
+      "author": "Robert C. Martin",
+      "year": 2008
+    },
+    {
+      "id": 5,
+      "title": "The Pragmatic Programmer",
+      "author": "David Thomas",
+      "year": 1999
+    },
+    {
+      "id": 6,
+      "title": "You Don't Know JS: Scope & Closures",
+      "author": "Kyle Simpson",
+      "year": 2014
+    },
+    {
+      "id": 7,
+      "title": "Eloquent JavaScript",
+      "author": "Marijn Haverbeke",
+      "year": 2018
+    },
+    {
+      "id": 8,
+      "title": "The Lean Startup",
+      "author": "Eric Ries",
+      "year": 2011
+    },
+    {
+      "id": 9,
+      "title": "Design Patterns: Elements of Reusable Object-Oriented Software",
+      "author": "Gang of Four",
+      "year": 1994
+    },
+    {
+      "id": 10,
+      "title": "Refactoring: Improving the Design of Existing Code",
+      "author": "Martin Fowler",
+      "year": 1999
+    },
+    {
+      "id": 11,
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "year": 1988
+    },
+    {
+      "id": 12,
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "year": 1960
+    },
+    {
+      "id": 13,
+      "title": "1984",
+      "author": "George Orwell",
+      "year": 1949
+    },
+    {
+      "id": 14,
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "year": 1813
+    },
+    {
+      "id": 15,
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "year": 1925
+    }
+  ]
+}

@@ -1,12 +1,6 @@
 {
   "books": [
     {
-      "id": 1,
-      "title": "Atomic Habits",
-      "author": "James Clear",
-      "year": 2018
-    },
-    {
       "id": 2,
       "title": "The 7 Habits of Highly Effective People",
       "author": "Stephen R. Covey",
@@ -89,6 +83,10 @@
       "title": "The Great Gatsby",
       "author": "F. Scott Fitzgerald",
       "year": 1925
+    },
+    {
+      "title": "New Book",
+      "id": 16
     }
   ]
 }
